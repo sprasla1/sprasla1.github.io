@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Japan & South Korea Trip 2026</title>
+    <meta
+      name="description"
+      content="A day-by-day group itinerary for Japan and South Korea, May 14-28, 2026."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="trip-hero">
+      <img
+        class="trip-hero__image"
+        src="https://commons.wikimedia.org/wiki/Special:FilePath/Fushimi_Inari-Taisha.jpg?width=1800"
+        alt="Torii gates at Fushimi Inari Taisha in Kyoto"
+      />
+      <div class="trip-hero__shade"></div>
+      <nav class="topbar" aria-label="Primary">
+        <div class="topbar__links">
+          <a href="#schedule">Schedule</a>
+          <a href="#stays">Stays</a>
+          <a href="#flights">Flights</a>
+        </div>
+      </nav>
+
+      <div class="trip-hero__content" id="top">
+        <p class="eyebrow">SAM FAM</p>
+        <h1>Japan & South Korea 2026</h1>
+        <p class="lede">
+          May 14 - May 28
+        </p>
+        <div class="hero-actions" aria-label="Quick links">
+          <a class="button button--primary" href="#schedule">View days</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="planner-shell" id="schedule" aria-labelledby="schedule-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Day by day</p>
+            <h2 id="schedule-title">Schedule</h2>
+          </div>
+          <p class="section-kicker">
+            Filter by country or search for a city, activity, hotel, or reservation.
+          </p>
+        </div>
+
+        <div class="schedule-toolbar" aria-label="Schedule controls">
+          <div class="filter-group" aria-label="Filter by country">
+            <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">
+              All
+            </button>
+            <button class="filter-button" type="button" data-filter="japan" aria-pressed="false">
+              Japan
+            </button>
+            <button class="filter-button" type="button" data-filter="korea" aria-pressed="false">
+              Korea
+            </button>
+            <button class="filter-button" type="button" data-filter="transit" aria-pressed="false">
+              Transit
+            </button>
+          </div>
+          <label class="search-control">
+            <span class="visually-hidden">Search schedule</span>
+            <input
+              id="scheduleSearch"
+              type="search"
+              placeholder="Search itinerary"
+              autocomplete="off"
+            />
+          </label>
+        </div>
+
+        <p class="results-line" id="resultsLine" aria-live="polite"></p>
+        <div class="day-rail" id="dayRail" aria-label="Jump to day"></div>
+        <div class="day-grid" id="dayGrid"></div>
+      </section>
+
+      <section class="info-band info-band--light" id="stays" aria-labelledby="stays-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Bases</p>
+            <h2 id="stays-title">Hotels</h2>
+          </div>
+        </div>
+        <div class="hotel-grid">
+          <article class="hotel-card">
+            <span class="hotel-card__date">May 15-20</span>
+            <h3>Hyatt Place Kyoto</h3>
+            <p>Kyoto base with 3:00 PM check-in and 11:00 AM check-out.</p>
+          </article>
+          <article class="hotel-card">
+            <span class="hotel-card__date">May 20-23</span>
+            <h3>Tokyo Shiomi Bay Prince Hotel</h3>
+            <p>Tokyo base before the Seoul flight.</p>
+          </article>
+          <article class="hotel-card">
+            <span class="hotel-card__date">May 23-26</span>
+            <h3>The Splaisir Seoul Myeongdong</h3>
+            <p>Seoul base near Myeongdong and transit-friendly city stops.</p>
+          </article>
+          <article class="hotel-card">
+            <span class="hotel-card__date">May 26-28</span>
+            <h3>Tokyo Shiomi Bay Prince Hotel</h3>
+            <p>Final Tokyo stay before the Narita flight home.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="info-band" id="flights" aria-labelledby="flights-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Flight plan</p>
+            <h2 id="flights-title">Flights</h2>
+          </div>
+        </div>
+        <div class="flight-list">
+          <article class="flight-row">
+            <span>May 14</span>
+            <strong>IAH 5:00 AM to SFO 7:15 AM</strong>
+            <p>Main group connection to San Francisco.</p>
+          </article>
+          <article class="flight-row">
+            <span>May 14</span>
+            <strong>AUS 7:00 AM to SFO 9:01 AM</strong>
+            <p>Iman's connection to San Francisco.</p>
+          </article>
+          <article class="flight-row">
+            <span>May 14-15</span>
+            <strong>SFO 10:45 AM to KIX 2:50 PM</strong>
+            <p>Arrive in Osaka on May 15, then transfer to Kyoto.</p>
+          </article>
+          <article class="flight-row">
+            <span>May 23</span>
+            <strong>Tokyo 8:55 AM to Seoul 11:25 AM</strong>
+            <p>ZIPAIR nonstop, 2 hr 30 min.</p>
+          </article>
+          <article class="flight-row">
+            <span>May 26</span>
+            <strong>Seoul 9:45 AM to Tokyo 12:15 PM</strong>
+            <p>Jeju Air nonstop, 2 hr 30 min.</p>
+          </article>
+          <article class="flight-row">
+            <span>May 28</span>
+            <strong>NRT 5:00 PM to IAH 3:00 PM</strong>
+            <p>Flight home, with Iman's IAH to AUS leg at 4:30 PM.</p>
+          </article>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>Weather</strong>
+        <p>
+          Forecasts update through <a href="https://open-meteo.com/en/docs" target="_blank" rel="noreferrer">Open-Meteo</a>
+          when each date is inside the available forecast range.
+        </p>
+      </div>
+      <div>
+        <strong>Photos</strong>
+        <p>
+          Trip photos are configured in <code>script.js</code> so the group can swap images as plans change.
+        </p>
+      </div>
+    </footer>
+
+    <script src="script.js?v=20260505-4" defer></script>
+  </body>
+</html>
